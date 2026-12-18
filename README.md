@@ -1,6 +1,6 @@
 # Trollsk for Omarchy
 
-Trollsk is a dark theme with pine shadows, moss green and muted gold. Four original illustrations revisit Norwegian folk tales through the charcoal lines and watercolors of Theodor Kittelsen.
+Trollsk is a dark theme with pine shadows, moss green and muted gold. Five original illustrations revisit Norwegian folk tales through the charcoal lines and watercolors of Theodor Kittelsen.
 
 [![Skogtroll, Nøkken, Grubleren, Soria Moria](screenshots/gallery.webp)](screenshots/intros.mp4)
 
@@ -26,6 +26,7 @@ To enable the intros, run `omarchy theme bg intro enable`. Hyprland animations m
 | [Nøkken](backgrounds/2-nokken.webp) | Two amber eyes peer through wet roots at a copper leaf on a forest lake. | [Play](backgrounds/intros/2-nokken.mp4) |
 | [Grubleren](backgrounds/3-grubleren.webp) | A raven perches on a mountain troll’s nose above a snowy valley. | [Play](backgrounds/intros/3-grubleren.mp4) |
 | [Soria Moria](backgrounds/4-soriamoria.webp) | A traveller at a rope bridge looks across the mist toward a golden castle. | [Play](backgrounds/intros/4-soriamoria.mp4) |
+| [Omarchy](backgrounds/5-omarchy.webp) | A troll peers over the carved Omarchy wordmark as a traveller raises a lantern beside a forest stream. | [Play](backgrounds/intros/5-omarchy.mp4) |
 
 Each WebP image measures 6144 × 3456 pixels. Each H.264 intro runs for 5.25 seconds at 3840 × 2160 and 24 frames per second.
 
