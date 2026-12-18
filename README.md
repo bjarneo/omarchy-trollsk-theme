@@ -1,6 +1,6 @@
-# Kittelsen for Omarchy
+# Trollsk for Omarchy
 
-Kittelsen is a dark theme with pine shadows, moss green and muted gold. Four original illustrations revisit Norwegian folk tales through the charcoal lines and watercolors of Theodor Kittelsen.
+Trollsk is a dark theme with pine shadows, moss green and muted gold. Four original illustrations revisit Norwegian folk tales through the charcoal lines and watercolors of Theodor Kittelsen.
 
 [![Skogtroll, Nøkken, Grubleren, Soria Moria](screenshots/gallery.webp)](screenshots/intros.mp4)
 
@@ -9,10 +9,10 @@ Kittelsen is a dark theme with pine shadows, moss green and muted gold. Four ori
 ## Install
 
 ```sh
-omarchy theme install https://github.com/bjarneo/omarchy-kittelsen-theme.git
+omarchy theme install https://github.com/bjarneo/omarchy-trollsk-theme.git
 ```
 
-To apply this theme again, run `omarchy theme set kittelsen`.
+To apply this theme again, run `omarchy theme set trollsk`.
 
 To select the next wallpaper, run `omarchy theme bg next`.
 
@@ -40,4 +40,4 @@ The illustrations draw on these public-domain works by Theodor Kittelsen:
 
 ## Workspace 6
 
-[![Kittelsen with btop, Pixeltop and Cliamp on workspace 6](preview.png)](preview.png)
+[![Trollsk with btop, Pixeltop and Cliamp on workspace 6](preview.png)](preview.png)
