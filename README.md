@@ -2,9 +2,7 @@
 
 Trollsk is a dark theme with pine shadows, moss green and muted gold. Five original illustrations revisit Norwegian folk tales through the charcoal lines and watercolors of Theodor Kittelsen.
 
-[![Skogtroll, Nøkken, Grubleren, Soria Moria](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Skogtroll, Nøkken, Grubleren, Soria Moria](screenshots/gallery.webp)
 
 ## Install
 
